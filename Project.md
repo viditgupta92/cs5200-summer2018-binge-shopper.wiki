@@ -1,6 +1,7 @@
 ## Problem Statement
 	
-Sellers can have a large inventor y of goods but don’t have a large buyer base to who they can sell. Buyers who wish to buy a product might not know about a seller and the products they are selling. Also, they have limited description of products they wish to buy and need to go to local seller to buy that product. Local stores have limited reachability and can not be scaled to a very big audience. In order to bridge this gap between a seller and buyer we are proposing a Web based solution.
+Sellers can have a large inventory of  goods but don’t have a large buyer base to who they can sell. Buyers who wish to buy a product might not know about a seller and the products they are selling. Also, they have limited description of products they wish to buy and need to go to local seller to buy that product. Local stores have limited reachability and can not be scaled to a very big audience. In order to bridge this gap between a seller and buyer we are proposing a Web based solution.
+
 
 ## Proposed Solution
 
