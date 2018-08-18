@@ -51,7 +51,7 @@ Our solution is to connect sellers to large number of buyers and provide buyers 
 
 ## How API will be Used
 
-https://webhose.io/
+https://developer.walmart.com
 
 The API will be used to fetch data for buyers and sellers. If a seller wish to sell a product, they can search the product using the api. The seller can then list that product under their account along with the quantity they are selling. The buyer can search the products and can buy a product if any seller is selling it. Reviewer can review any product listed from the api.
 
