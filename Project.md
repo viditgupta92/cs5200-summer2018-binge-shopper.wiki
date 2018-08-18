@@ -1,11 +1,11 @@
 ## Problem Statement
 	
-Sellers can have a large inventory of  goods but don’t have a large buyer base to who they can sell. Buyers who wish to buy a product might not know about a seller and the products they are selling. Also, they have limited description of products they wish to buy and need to go to local seller to buy that product. Local stores have limited reachability and can not be scaled to a very big audience. In order to bridge this gap between a seller and buyer we are proposing a Web based solution.
+Sellers can have a large inventory of  goods but don’t have a large buyer base to who they can sell. Buyers who wish to buy a product might not know about a seller and the products they are selling. Also, they have limited description of products they wish to buy and need to go to local seller to buy that product. Local stores have limited reachability and can not be scaled to a very big audience. In order to bridge this gap between a seller and buyer we are proposing a android based solution.
 
 
 ## Proposed Solution
 
-Our solution is to connect sellers to large number of buyers and provide buyers with large number of products to choose from through a Web based application. The application will enable sellers to list their products on an online platform through a dashboard. The buyer can search through a range of products available online listed by various seller. If a buyer likes a product, they can either add it into their wish list or can buy that product.
+Our solution is to connect sellers to large number of buyers and provide buyers with large number of products to choose from through a android based application. The application will enable sellers to list their products on an online platform through a dashboard. The buyer can search through a range of products available online listed by various seller. If a buyer likes a product, they can either add it into their wish list or can buy that product.
 
 ## Potential Domain Objects
 
@@ -40,9 +40,9 @@ Our solution is to connect sellers to large number of buyers and provide buyers 
 
 ## User Relation with Domain Objects
 * Buyer buys a product. Buyer adds product to wishlist.
-* Reviewer reviews a product. Reviewer give ratings to a movie.
-* Seller adds a movie to the inventory. Seller sells a movie.
-* Admin can perform CRUD operations on movie.
+* Reviewer reviews a product. Reviewer give ratings to a seller.
+* Seller adds a product to the inventory. Seller sells a product.
+* Admin can perform CRUD operations on orders.
 
 ## Domain Object Relation with other Domain Object
 * Product undergoes a transaction when it is purchased/sold. Product is added to the inventory when the seller registers to sell the Product.
