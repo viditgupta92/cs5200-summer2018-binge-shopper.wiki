@@ -24,6 +24,32 @@ Admin can also delete a buyer or seller's account. Admin can also delete any ord
 3. bob/bob - seller
 4. anonymous
 
-## 
-The detailed steps validate the functional requirements of the project.
+## User related to another user
+
+### Buyer(alice) buys product from seller(bob):
+
+**Pre-requisite**:
+Add product in seller's(bob) inventory
+* Login as bob with its username and password.
+* Search for a product to add to the inventory e.g.- bose headphones.
+* Select quantity and price, and click "Add to Inventory".
+* Logout from the application.
+
+**Steps**:
+* Login as buyer(alice) with its username and password.
+* Search for the same product that was added in bob's inventory.
+* Select desired quantity and click "Add to cart".
+* Order placed successfully message pops up.
+
+### Buyer(alice) reviews seller(bob):
+
+**Pre-requisite**:
+alice should have bought product sold by bob
+
+**Steps**:
+* Login as buyer(alice) with its username and password.
+* Search for the product in bob's inventory.
+* Place an order for the same product.
+* Navigate to Order History, and go to to the just placed order and click on "Add Seller Review" and provide review.
+
 
