@@ -1,4 +1,7 @@
 # Binge Shopper
+* Binge Shopper is an android mobile application that connect sellers to large number of buyers and provide buyers with large number of products to choose from through an android based application. 
+* The application enable sellers to list their products on an online platform through a dashboard.
+* The buyer can search through a range of products available online listed by various seller. If a buyer likes a product, they can either add it into their wish list or can buy that product.
 
 ## Links
 
