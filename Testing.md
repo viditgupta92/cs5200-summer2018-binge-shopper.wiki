@@ -11,6 +11,13 @@ The project video can be found below:
 
 This page lists detailed steps for testing the Binge Shopper application. 
 
+## User Types
+* Admin: App has an admin user. Admin has the authority to approve/reject a buyer or seller.
+Admin can also delete a buyer or seller's account. Admin can also delete any order placed  by buyer.
+* Buyer: Buyer will be able to search for products, add products to wishlist, place an order, give product and seller reviews.
+* Seller: Seller can search for products, and add products to their inventory along with their price.
+* Anonymous User: Anonymous user can browse and search products and get product reviews, but won't be able to buy, add products to wishlist and place an order. In order to do these actions, user needs to register an account and login.
+
 ## User Accounts
 1. admin/admin - user with admin role
 2. alice/alice - buyer
