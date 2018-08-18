@@ -18,7 +18,7 @@ Admin can also delete a buyer or seller's account. Admin can also delete any ord
 * Seller: Seller can search for products, and add products to their inventory along with their price.
 * Anonymous User: Anonymous user can browse and search products and get product reviews, but won't be able to buy, add products to wishlist and place an order. In order to do these actions, user needs to register an account and login.
 
-## User Accounts
+## User Account Credentials
 1. admin/admin - user with admin role
 2. alice/alice - buyer
 3. bob/bob - seller
