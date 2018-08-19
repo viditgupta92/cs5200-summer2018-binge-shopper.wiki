@@ -51,7 +51,7 @@ alice should have bought product sold by bob
 * Login as buyer(alice) with its username and password.
 * Search for the product in bob's inventory.
 * Place an order for the same product.
-* Navigate to Order History, and go to to the just placed order and click on "Add Seller Review" and provide review.
+* Navigate to Order History, and go to to the just placed order and click on "Seller Review" and provide review.
 
 ## User searches for list of domain objects that match a criteria
 
