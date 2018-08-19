@@ -52,4 +52,25 @@ alice should have bought product sold by bob
 * Place an order for the same product.
 * Navigate to Order History, and go to to the just placed order and click on "Add Seller Review" and provide review.
 
+## User searches for list of domain objects that match a criteria
+
+### Buyer/Seller/Anonymous user searches for product
+* Go to homepage as an anonymous user.
+* Search for the desired product, e.g. iphone8.
+* A list of search result matching the query is displayed.
+
+## User views details of a particular domain object listed in the search results
+
+### Buyer/Seller/Anonymous views product details from search results
+* Go to homepage as an anonymous/buyer/seller.
+* Search for the desired product, e.g. bose quiet comfort 35.
+* A list of search result matching the query is displayed.
+* Selecting the desired product from the search result navigates to the product page.
+* Product page lists product description along with reviews.
+
+## User views all domain objects related to the user
+
+* Buyer(alice) can see his profile details, products added to wishlist, products ordered and reviews posted by him/her.
+* Seller(bob) can see his profile details, products in the inventory and reviews received by him/her.
+* Admin(admin) can see his profile details, approve users and delete users from the application.
 
