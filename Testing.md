@@ -72,12 +72,12 @@ alice should have bought product sold by bob
 
 ## User views all domain objects related to the user
 
-* Buyer(alice) can see his profile details, products added to wishlist, products ordered and reviews posted by him/her.
-* Seller(bob) can see his profile details, products in the inventory and reviews received by him/her.
+* Buyer(alice) can see his profile details, products added to wishlist, add products to cart, place an order.
+* Seller(bob) can see his profile details, products in the inventory..
 * Admin(admin) can approve/unapprove users and delete seller inventory, buyer's wishlist and orders from the application.
 
 ## User views all other users related to the user
-* Admin(admin) can see the list of users to be approved or deleted in "approve users" or "delete users" tab in the left navbar.
+* Admin(admin) can see the list of users to be approved/unapproved or deleted.
 * Buyer(alice) can see the list of products sold by different seller.
 
 ## User related to a domain object
@@ -91,6 +91,7 @@ alice should have bought product sold by bob
 ### Buyer adds product to cart
 * Login as buyer(alice) with its username and password.
 * Search for the product in bob's inventory.
+* Choose the desired quantity and the seller(if available).
 * Click add to cart button, to add product to cart.
 * On the left panel, click on cart to view the products added.
 
@@ -105,7 +106,7 @@ alice should have bought product sold by bob
 ### Seller adds product to inventory
 * Login as seller(bob) with its username and password.
 * Search for the product using the search bar at the top.
-* Select the desired product from the search result, add quantity and price and click add to inventory.
+* Select the desired product from the search result, add quantity and price and click "Add to Inventory".
 * On the left panel, click on inventory to view the products added.
 
 ### Buyer/Seller updates profile
@@ -118,7 +119,7 @@ alice should have bought product sold by bob
 * Product is added/removed from the wishlist by the buyer (steps provided above)
 * Product review for a particular product posted by buyer (steps provided above)
 * Product is added to the inventory of the seller (steps provided above)
-* Transaction added when an order is placed
+* List of Products in an placed order(steps provided above).
 
 ## Admin(admin) approves Seller/Buyers
 * Login as admin with a username and password.
@@ -126,10 +127,9 @@ alice should have bought product sold by bob
 
 ## Admin(admin) lists all users
 * Login as admin with a username and password.
-* Admin navigates to Approve Users tab.
-* Admin can see a list of users using the application.
+* Admin can see a list of all approved/unapproved users using the application.
 
 ## Admin(admin) can remove a user
 * Login as admin with a username and password
-* Admin navigates to Approve Users tab. He will see a list of users, except admin, and their respective status.
+* Admin see a list of users, except admin, and their respective approval status.
 * Admin can delete any user.
