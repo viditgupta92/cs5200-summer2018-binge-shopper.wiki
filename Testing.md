@@ -38,7 +38,8 @@ Add product in seller's(bob) inventory
 **Steps**:
 * Login as buyer(alice) with its username and password.
 * Search for the same product that was added in bob's inventory.
-* Select desired quantity and click "Add to cart".
+* Select desired quantity and the seller(if available).
+* Then, click "Add to cart".
 * Order placed successfully message pops up.
 
 ### Buyer(alice) reviews seller(bob):
