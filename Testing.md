@@ -54,6 +54,12 @@ alice should have bought product sold by bob
 * Place an order for the same product.
 * Navigate to Order History, and go to to the just placed order and click on "Seller Review" and provide review.
 
+### Admin(admin) approves/disapproves/delete buyer/seller:
+**Steps**:
+* Login as Admin with its username and password.
+* A list of all sellers and buyers is displayed.
+* Move approval bar to left for disapproval and right for approval.
+
 ## User searches for list of domain objects that match a criteria
 
 ### Buyer/Seller/Anonymous user searches for product
