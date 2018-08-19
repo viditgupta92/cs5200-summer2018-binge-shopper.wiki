@@ -80,7 +80,43 @@ alice should have bought product sold by bob
 
 ## User related to a domain object
 
+### Buyer adds product to wishlist
+* Login as buyer(alice) with its username and password.
+* Search for the product in bob's inventory.
+* Click star button, to add product to wishlist.
+* On the left panel, click on wishlist to view the products added.
+
+### Buyer adds product to cart
+* Login as buyer(alice) with its username and password.
+* Search for the product in bob's inventory.
+* Click add to cart button, to add product to cart.
+* On the left panel, click on cart to view the products added.
+
+### Buyer places an order
+* Login as buyer(alice) with its username and password.
+* Search for the product in bob's inventory.
+* Choose the desired quantity and the seller(if available).
+* Click add to cart button, to add product to cart.
+* On the left panel, click on cart to view the products added.
+* In the cart, click on "Place Order".
+
+### Seller adds product to inventory
+* Login as seller(bob) with its username and password.
+* Search for the product using the search bar at the top.
+* Select the desired product from the search result, add quantity and price and click add to inventory.
+* On the left panel, click on inventory to view the products added.
+
+### Buyer/Seller updates profile
+* Login as buyer(alice)/seller(bob) with its username and password.
+* On the left panel, click on profile.
+* Update the user fields and click "Update Profile".
+* On the left panel, click on Home and then Profile again to see the updated fields.
+
 ## Domain object related to another domain object
+* Product is added/removed from the wishlist by the buyer (steps provided above)
+* Product review for a particular product posted by buyer (steps provided above)
+* Product is added to the inventory of the seller (steps provided above)
+* Transaction added when an order is placed
 
 ## Admin(admin) approves Seller/Buyers
 * Login as admin with a username and password.
