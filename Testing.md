@@ -73,7 +73,7 @@ alice should have bought product sold by bob
 
 * Buyer(alice) can see his profile details, products added to wishlist, products ordered and reviews posted by him/her.
 * Seller(bob) can see his profile details, products in the inventory and reviews received by him/her.
-* Admin(admin) can see his profile details, approve users and delete users from the application.
+* Admin(admin) can approve/unapprove users and delete seller inventory, buyer's wishlist and orders from the application.
 
 ## User views all other users related to the user
 * Admin(admin) can see the list of users to be approved or deleted in "approve users" or "delete users" tab in the left navbar.
