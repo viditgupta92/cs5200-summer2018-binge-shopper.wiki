@@ -132,4 +132,4 @@ alice should have bought product sold by bob
 ## Admin(admin) can remove a user
 * Login as admin with a username and password
 * Admin see a list of users, except admin, and their respective approval status.
-* Admin can delete any user.
+* Admin can delete any user by clicking on the delete icon on the right.
