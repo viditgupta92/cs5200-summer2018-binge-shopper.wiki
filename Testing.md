@@ -5,7 +5,7 @@
 
 ## Links
 
-Our back-end of the project is hosted on AWS and the link for the android application is as follows:
+Our apk for our android application can be found below:
 
 The project video can be found below: 
 
