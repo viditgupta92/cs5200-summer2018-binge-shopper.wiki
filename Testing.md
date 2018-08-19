@@ -82,8 +82,16 @@ alice should have bought product sold by bob
 
 ## Domain object related to another domain object
 
-## Admin(admin) approves Seller/Critics
+## Admin(admin) approves Seller/Buyers
+* Login as admin with a username and password.
+* Admin can approve a buyer or a seller.
 
 ## Admin(admin) lists all users
+* Login as admin with a username and password.
+* Admin navigates to Approve Users tab.
+* Admin can see a list of users using the application.
 
-Admin(admin) view or deletes messages(notes) sent to him by other users
+## Admin(admin) can remove a user
+* Login as admin with a username and password
+* Admin navigates to Approve Users tab. He will see a list of users, except admin, and their respective status.
+* Admin can delete any user.
