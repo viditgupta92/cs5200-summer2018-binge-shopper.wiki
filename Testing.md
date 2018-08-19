@@ -40,6 +40,7 @@ Add product in seller's(bob) inventory
 * Search for the same product that was added in bob's inventory.
 * Select desired quantity and the seller(if available).
 * Then, click "Add to cart".
+* Navigate to cart on the left panel, then click "Place Order".
 * Order placed successfully message pops up.
 
 ### Buyer(alice) reviews seller(bob):
