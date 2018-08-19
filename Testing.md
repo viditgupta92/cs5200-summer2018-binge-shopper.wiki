@@ -76,4 +76,14 @@ alice should have bought product sold by bob
 
 ## User views all other users related to the user
 * Admin(admin) can see the list of users to be approved or deleted in "approve users" or "delete users" tab in the left navbar.
-* Buyer(alice) can see the seller name from whom they bought product in the order history in left navbar.
+* Buyer(alice) can see the list of products sold by different seller.
+
+## User related to a domain object
+
+## Domain object related to another domain object
+
+## Admin(admin) approves Seller/Critics
+
+## Admin(admin) lists all users
+
+Admin(admin) view or deletes messages(notes) sent to him by other users
