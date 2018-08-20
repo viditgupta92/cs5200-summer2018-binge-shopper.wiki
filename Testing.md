@@ -8,6 +8,7 @@
 Our apk for our android application can be found below:
 
 The project video can be found below: 
+https://youtu.be/AWiosktLPuk
 
 This page lists detailed steps for testing the Binge Shopper application. 
 
